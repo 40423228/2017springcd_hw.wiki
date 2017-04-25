@@ -1,1 +1,0 @@
-<button onClick="lity('https://vimeo.com/206084321')"><span class="glyphicon glyphicon-facetime-video"></span>stunnel設定</button> 
