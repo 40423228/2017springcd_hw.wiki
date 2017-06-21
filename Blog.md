@@ -67,3 +67,25 @@
 <a href="https://40423228.github.io/2017springcd_hw/blog/W10.html">第十周連結</a>
 
 一.Fourbar Walker Vrep
+
+<a href="https://40423228.github.io/2017springcd_hw/blog/W11.html">第十一周連結</a>
+
+一.利用漸開線原理, 以 Brython 繪製單一正齒輪廓
+
+<a href="https://40423228.github.io/2017springcd_hw/blog/W10.html">第十二周連結</a>
+
+一.漸開線齒輪繪製
+
+<a href="https://40423228.github.io/2017springcd_hw/blog/W10.html">第十五周連結</a>
+
+一.在畫布正中央畫一個漸開線正齒輪輪廓,並在正齒輪中央寫上自己的學號。
+二.畫出只有上半齒形的漸開線正齒輪輪廓 
+三.嚙合齒輪
+四.在 Onshape 完成相同齒輪組的囓合協同繪圖
+
+<a href="https://40423228.github.io/2017springcd_hw/blog/W10.html">第十七周連結</a>
+
+一.繪製一零件轉成html放入網誌
+二.各組員網誌上的 2D 繪圖, 並將程式碼顯示在繪圖網誌文章中
+三.把https://github.com/scrum-1/cdbw17這個倉儲設為subw17子目錄
+四、五. Solvespace 近端零組件繪圖，轉入 V-rep。
